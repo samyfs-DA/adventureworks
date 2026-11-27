@@ -22,7 +22,7 @@ To resolve this project, we need the following tables:
 Some screenshots:
 
 Code on ventas 2017:
-```
+```sql
 SELECT
     *
 FROM
@@ -35,7 +35,7 @@ LIMIT 10;
   - Second cleaning of data: this means removing null values and duplicates, then building a database for the join.
  
   Code:
-```
+```sql
   SELECT 
     v.numero_pedido AS numero_pedido, 
     v.clave_producto AS clave_producto, 
@@ -59,7 +59,7 @@ LIMIT 10;
    <img width="1070" height="397" alt="image" src="https://github.com/user-attachments/assets/174e22ae-bdf5-4964-a792-bd3790b15af5" />
 
   - Added two new columns to keep track of incoming and outgoing funds.
-```
+```sql
 SELECT
     v.numero_pedido AS numero_pedido,
     v.clave_producto AS clave_producto,
@@ -85,7 +85,7 @@ SELECT
   <img width="1242" height="364" alt="image" src="https://github.com/user-attachments/assets/fcd1519a-b69e-4b12-a480-f47ae07790f6" />
 
   - Calculate revenue and cost per country.
-    ```
+    ```sql
     SELECT
     p.pais,
     p.clave_territorio,
@@ -109,7 +109,7 @@ SELECT
   <img width="1159" height="250" alt="image" src="https://github.com/user-attachments/assets/eb21036f-ce90-49a0-aa9b-ff3c7abca72c" />
 
   - It is important to realize a QA. This is true for every analysis.
-    ```
+    ```sql
     SELECT 
     COUNT (*) AS productos_precio_no_valido
     FROM 
