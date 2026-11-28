@@ -2,7 +2,7 @@
 Financial Performance Analysis
 
 <img width="48" height="48" src="https://img.icons8.com/fluency/48/sql.png" alt="sql" title="SQL"/></br>
-AdventureWorks is a financial enterprise. This project involved analyzing revenue, campaigns, ROI, and ROMI.
+In AdventureWorks, the financial manager needs to analyze revenue, campaigns, ROI, and ROMI.
 
 To resolve this project, we need the following tables:
 - ventas_2017: Transaction table from 2017.
